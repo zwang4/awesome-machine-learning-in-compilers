@@ -264,7 +264,7 @@ for Extreme Summarization of Source Code](http://proceedings.mlr.press/v48/allam
 ## Talks and Tutorials
 - Tianqi Chen, etc., [MLC: Machine Learning Compiler](https://mlc.ai/index.html)([GitHub](https://github.com/mlc-ai/mlc-en)). OcotoML 2022.
 - Saman Amarasinghe, [Compiler 2.0: Using Machine Learning to Modernize Compiler Technology](https://www.youtube.com/watch?v=a1w_NKDVdkI). LCTES 2020.
-- Amir Ashouri, [Compiler Autotuning usingLearning: A State-of-the-art Review](https://youtu.be/xNixKfDxDZE) ([slides](http://amirashouri.ca/resources/Amir_CompileAutotuning_Talk_2019_Google.pdf)). Polytechnic University of Milan 2018.
+- Amir Ashouri, [Compiler Autotuning using Machine Learning: A State-of-the-art Review](https://youtu.be/xNixKfDxDZE) ([slides](http://amirashouri.ca/resources/Amir_CompileAutotuning_Talk_2019_Google.pdf)). Polytechnic University of Milan 2018.
 
 ## Software
 - [PROM](https://github.com/HuantWang/PROM/) - A Python Toolkit to help identify ML model misprediction after deployment ([paper](https://arxiv.org/pdf/2501.00298)).
@@ -282,8 +282,10 @@ for Extreme Summarization of Source Code](http://proceedings.mlr.press/v48/allam
 - [OpenTuner](https://github.com/jansel/opentuner) - Framework for building domain-specific multi-objective program autotuners ([paper](http://groups.csail.mit.edu/commit/papers/2014/ansel-pact14-opentuner.pdf); [slides](http://groups.csail.mit.edu/commit/papers/2014/ansel-pact14-opentuner-slides.pdf))
 - [ONNX-MLIR](http://onnx.ai/onnx-mlir/) - Representation and Reference Lowering of ONNX Models in MLIR Compiler Infrastructure ([paper](https://arxiv.org/pdf/2008.08272.pdf)).
 - [IREE](https://github.com/openxla/iree) - A retargetable MLIR-based machine learning compiler and runtime toolkit. 
-- [NEURAX](https://github.com/rustnew/NEURAX) - Analytical compiler for neural network architectures. Predicts training cost, memory, and performance before training (<50ms, zero GPU). MLIR/LLVM 18 
-- [Kernel-Atlas](https://github.com/nazeeh111/Kernel-Atlas) - Open-source benchmark and atlas of GPU/CUDA kernel optimization strategies with reproducible performance .backend.
+- [NEURAX](https://github.com/rustnew/NEURAX) - Analytical compiler for neural network architectures. Predicts training cost, memory, and performance before training (<50ms, zero GPU). MLIR/LLVM 18 backend.
+
+
+- [Kernel-Atlas](https://github.com/nazeeh111/Kernel-Atlas) - Open-source benchmark and atlas of GPU/CUDA kernel optimization strategies with reproducible performance measurements.
 
 ## Benchmarks and Datasets
 - [TenSet: A Large-scale Program Performance Dataset for Learned Tensor Compilers](https://github.com/tlc-pack/tenset) - A dataset of tensor program performance records for six commonly used hardware platforms ([paper](https://openreview.net/pdf?id=aIfp8kLuvc9)).
