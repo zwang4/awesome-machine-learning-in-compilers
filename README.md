@@ -284,7 +284,6 @@ for Extreme Summarization of Source Code](http://proceedings.mlr.press/v48/allam
 - [IREE](https://github.com/openxla/iree) - A retargetable MLIR-based machine learning compiler and runtime toolkit. 
 - [NEURAX](https://github.com/rustnew/NEURAX) - Analytical compiler for neural network architectures. Predicts training cost, memory, and performance before training (<50ms, zero GPU). MLIR/LLVM 18 backend.
 
-
 - [Kernel-Atlas](https://github.com/nazeeh111/Kernel-Atlas) - Open-source benchmark and atlas of GPU/CUDA kernel optimization strategies with reproducible performance measurements.
 
 ## Benchmarks and Datasets
