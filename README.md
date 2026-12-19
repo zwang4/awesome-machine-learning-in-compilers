@@ -284,6 +284,8 @@ for Extreme Summarization of Source Code](http://proceedings.mlr.press/v48/allam
 - [IREE](https://github.com/openxla/iree) - A retargetable MLIR-based machine learning compiler and runtime toolkit. 
 - [NEURAX](https://github.com/rustnew/NEURAX) - Analytical compiler for neural network architectures. Predicts training cost, memory, and performance before training (<50ms, zero GPU). MLIR/LLVM 18 backend.
 
+- [Kernel-Atlas](https://github.com/nazeeh111/Kernel-Atlas) - Open-source benchmark and atlas of GPU/CUDA kernel optimization strategies with reproducible performance measurements.
+
 ## Benchmarks and Datasets
 - [TenSet: A Large-scale Program Performance Dataset for Learned Tensor Compilers](https://github.com/tlc-pack/tenset) - A dataset of tensor program performance records for six commonly used hardware platforms ([paper](https://openreview.net/pdf?id=aIfp8kLuvc9)).
 - [The Alberta Workloads for the SPEC CPU® 2017 Benchmark Suite](https://webdocs.cs.ualberta.ca/~amaral/AlbertaWorkloadsForSPECCPU2017/) - Additional workloads for the SPEC CPU2017 Benchmark Suite. 
