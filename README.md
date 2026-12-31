@@ -335,6 +335,7 @@ for Extreme Summarization of Source Code](http://proceedings.mlr.press/v48/allam
 - Amir Ashouri, [Compiler Autotuning using Machine Learning: A State-of-the-art Review](https://youtu.be/xNixKfDxDZE) ([slides](http://amirashouri.ca/resources/Amir_CompileAutotuning_Talk_2019_Google.pdf)). Polytechnic University of Milan 2018.
 
 ## Software
+- [Tbench Zero](https://github.com/Tbench-AI/zero) - Multi-backend GPU kernel language and compiler (CUDA/ROCm/Metal/Vulkan) with static Z3 shared-memory race verification and measured H100 WGMMA/SwiGLU benchmarks (Apache 2.0-NC).
 - [PROM](https://github.com/HuantWang/PROM/) - A Python Toolkit to help identify ML model misprediction after deployment ([paper](https://arxiv.org/pdf/2501.00298)).
 - [ML-Compiler-Bridge](https://github.com/IITH-Compilers/ML-Compiler-Bridge) - Library to interface Compilers and ML models for ML-Enabled Compiler Optimizations ([paper](https://arxiv.org/pdf/2311.10800.pdf)).
 - [Supersonic](https://github.com/HuantWang/SUPERSONIC) - Automate reinforcement learning architecture design ([paper](https://zwang4.github.io/publications/cc22.pdf)).
